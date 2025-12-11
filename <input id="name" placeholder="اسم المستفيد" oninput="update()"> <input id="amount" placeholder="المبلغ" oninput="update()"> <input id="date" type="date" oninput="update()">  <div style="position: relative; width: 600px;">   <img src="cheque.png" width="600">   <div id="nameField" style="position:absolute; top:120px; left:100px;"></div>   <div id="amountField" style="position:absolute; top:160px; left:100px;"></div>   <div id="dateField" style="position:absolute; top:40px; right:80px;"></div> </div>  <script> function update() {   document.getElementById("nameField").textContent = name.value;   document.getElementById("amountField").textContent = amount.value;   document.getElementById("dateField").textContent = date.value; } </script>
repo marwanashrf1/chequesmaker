@@ -1,0 +1,18 @@
+<input id="name" placeholder="اسم المستفيد" oninput="update()">
+<input id="amount" placeholder="المبلغ" oninput="update()">
+<input id="date" type="date" oninput="update()">
+
+<div style="position: relative; width: 600px;">
+  <img src="cheque.png" width="600">
+  <div id="nameField" style="position:absolute; top:120px; left:100px;"></div>
+  <div id="amountField" style="position:absolute; top:160px; left:100px;"></div>
+  <div id="dateField" style="position:absolute; top:40px; right:80px;"></div>
+</div>
+
+<script>
+function update() {
+  document.getElementById("nameField").textContent = name.value;
+  document.getElementById("amountField").textContent = amount.value;
+  document.getElementById("dateField").textContent = date.value;
+}
+</script>
